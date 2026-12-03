@@ -146,6 +146,28 @@
     },
     {
      "pos": 4,
+     "teamId": 11581,
+     "team": "CB Aldaia B",
+     "g": 8,
+     "w": 3,
+     "l": 5,
+     "pf": 476,
+     "pa": 465,
+     "pts": 11
+    },
+    {
+     "pos": 5,
+     "teamId": 13583,
+     "team": "Arte Láctico CB Chiva",
+     "g": 8,
+     "w": 1,
+     "l": 7,
+     "pf": 291,
+     "pa": 516,
+     "pts": 9
+    },
+    {
+     "pos": 6,
      "teamId": 12981,
      "team": "CD Don Bosco B",
      "g": 7,
@@ -154,28 +176,6 @@
      "pf": 278,
      "pa": 421,
      "pts": 8
-    },
-    {
-     "pos": 5,
-     "teamId": 11581,
-     "team": "CB Aldaia B",
-     "g": 6,
-     "w": 1,
-     "l": 5,
-     "pf": 325,
-     "pa": 392,
-     "pts": 7
-    },
-    {
-     "pos": 6,
-     "teamId": 13583,
-     "team": "Arte Láctico CB Chiva",
-     "g": 6,
-     "w": 1,
-     "l": 5,
-     "pf": 218,
-     "pa": 365,
-     "pts": 7
     }
    ]
   }
@@ -1313,5 +1313,5 @@
    "box": null
   }
  ],
- "updated": "2026-11-28T15:24:23.816Z"
+ "updated": "2026-12-03T15:51:30.275Z"
 }

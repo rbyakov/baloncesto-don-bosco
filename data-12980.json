@@ -112,25 +112,25 @@
     },
     {
      "pos": 2,
-     "teamId": 10789,
-     "team": "CB Moncada \"a\"",
-     "g": 7,
-     "w": 5,
+     "teamId": 10128,
+     "team": "Piedras Maestrazgo Jovens L´eliana",
+     "g": 8,
+     "w": 6,
      "l": 2,
-     "pf": 433,
-     "pa": 361,
-     "pts": 12
+     "pf": 525,
+     "pa": 397,
+     "pts": 14
     },
     {
      "pos": 3,
-     "teamId": 10128,
-     "team": "Piedras Maestrazgo Jovens L´eliana",
-     "g": 7,
+     "teamId": 10789,
+     "team": "CB Moncada \"a\"",
+     "g": 8,
      "w": 5,
-     "l": 2,
-     "pf": 441,
-     "pa": 331,
-     "pts": 12
+     "l": 3,
+     "pf": 499,
+     "pa": 445,
+     "pts": 13
     },
     {
      "pos": 4,
@@ -1289,5 +1289,5 @@
    "box": null
   }
  ],
- "updated": "2026-11-29T15:26:55.287Z"
+ "updated": "2026-12-03T15:51:35.316Z"
 }
