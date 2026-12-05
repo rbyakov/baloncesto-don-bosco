@@ -68,6 +68,12 @@
    "registered": true
   },
   {
+   "id": "anazmb",
+   "name": "Isaac K.",
+   "no": 23,
+   "registered": false
+  },
+  {
    "id": "hvfh0m",
    "name": "Lucas A.",
    "no": 23,
@@ -115,34 +121,34 @@
      "pos": 1,
      "teamId": 13015,
      "team": "Ferriemocion Claret Azul",
-     "g": 7,
-     "w": 7,
+     "g": 8,
+     "w": 8,
      "l": 0,
-     "pf": 539,
-     "pa": 329,
-     "pts": 14
+     "pf": 593,
+     "pa": 343,
+     "pts": 16
     },
     {
      "pos": 2,
      "teamId": 10689,
      "team": "Picanya Bàsquet Futurpiso 13",
-     "g": 7,
-     "w": 6,
+     "g": 8,
+     "w": 7,
      "l": 1,
-     "pf": 437,
-     "pa": 294,
-     "pts": 13
+     "pf": 495,
+     "pa": 331,
+     "pts": 15
     },
     {
      "pos": 3,
      "teamId": 10520,
      "team": "Jesuitas M Blanco",
-     "g": 7,
+     "g": 8,
      "w": 4,
-     "l": 3,
-     "pf": 419,
-     "pa": 415,
-     "pts": 11
+     "l": 4,
+     "pf": 456,
+     "pa": 473,
+     "pts": 12
     },
     {
      "pos": 4,
@@ -157,6 +163,17 @@
     },
     {
      "pos": 5,
+     "teamId": 12981,
+     "team": "CD Don Bosco B",
+     "g": 8,
+     "w": 1,
+     "l": 7,
+     "pf": 292,
+     "pa": 475,
+     "pts": 9
+    },
+    {
+     "pos": 6,
      "teamId": 13583,
      "team": "Arte Láctico CB Chiva",
      "g": 8,
@@ -165,17 +182,6 @@
      "pf": 291,
      "pa": 516,
      "pts": 9
-    },
-    {
-     "pos": 6,
-     "teamId": 12981,
-     "team": "CD Don Bosco B",
-     "g": 7,
-     "w": 1,
-     "l": 6,
-     "pf": 278,
-     "pa": 421,
-     "pts": 8
     }
    ]
   }
@@ -1278,11 +1284,144 @@
    "away": "CD Don Bosco B",
    "homeId": 13015,
    "awayId": 12981,
-   "homeScore": null,
-   "awayScore": null,
+   "homeScore": 54,
+   "awayScore": 14,
    "venue": "Pab Muni Malvarrosa",
    "groupId": 2826,
-   "box": null
+   "box": [
+    {
+     "p": "3stsv7",
+     "no": 2,
+     "min": 20,
+     "pts": 0,
+     "p2": 0,
+     "p3": 0,
+     "p3a": 0,
+     "ft": 0,
+     "fta": 0,
+     "pf": 0
+    },
+    {
+     "p": "zi8knw",
+     "no": 4,
+     "min": 16,
+     "pts": 0,
+     "p2": 0,
+     "p3": 0,
+     "p3a": 0,
+     "ft": 0,
+     "fta": 0,
+     "pf": 0
+    },
+    {
+     "p": "5c1zlt",
+     "no": 7,
+     "min": 15,
+     "pts": 0,
+     "p2": 0,
+     "p3": 0,
+     "p3a": 0,
+     "ft": 0,
+     "fta": 0,
+     "pf": 0
+    },
+    {
+     "p": "mcemes",
+     "no": 8,
+     "min": 19,
+     "pts": 0,
+     "p2": 0,
+     "p3": 0,
+     "p3a": 0,
+     "ft": 0,
+     "fta": 0,
+     "pf": 3
+    },
+    {
+     "p": "n395zr",
+     "no": 10,
+     "min": 20,
+     "pts": 7,
+     "p2": 1,
+     "p3": 1,
+     "p3a": 1,
+     "ft": 2,
+     "fta": 2,
+     "pf": 3
+    },
+    {
+     "p": "1wnjvoy",
+     "no": 13,
+     "min": 15,
+     "pts": 0,
+     "p2": 0,
+     "p3": 0,
+     "p3a": 0,
+     "ft": 0,
+     "fta": 0,
+     "pf": 1
+    },
+    {
+     "p": "1jlbkes",
+     "no": 18,
+     "min": 20,
+     "pts": 3,
+     "p2": 0,
+     "p3": 1,
+     "p3a": 1,
+     "ft": 0,
+     "fta": 0,
+     "pf": 0
+    },
+    {
+     "p": "anazmb",
+     "no": 23,
+     "min": 20,
+     "pts": 4,
+     "p2": 2,
+     "p3": 0,
+     "p3a": 0,
+     "ft": 0,
+     "fta": 0,
+     "pf": 1
+    },
+    {
+     "p": "73sahz",
+     "no": 24,
+     "min": 20,
+     "pts": 0,
+     "p2": 0,
+     "p3": 0,
+     "p3a": 0,
+     "ft": 0,
+     "fta": 0,
+     "pf": 0
+    },
+    {
+     "p": "fm3gwc",
+     "no": 25,
+     "min": 20,
+     "pts": 0,
+     "p2": 0,
+     "p3": 0,
+     "p3a": 0,
+     "ft": 0,
+     "fta": 0,
+     "pf": 0
+    },
+    {
+     "p": "174d18j",
+     "no": 35,
+     "min": 15,
+     "pts": 0,
+     "p2": 0,
+     "p3": 0,
+     "p3a": 0,
+     "ft": 0,
+     "fta": 0,
+     "pf": 0
+    }
+   ]
   },
   {
    "id": 72644,
@@ -1313,5 +1452,5 @@
    "box": null
   }
  ],
- "updated": "2026-12-03T15:51:30.275Z"
+ "updated": "2026-12-05T15:30:07.001Z"
 }

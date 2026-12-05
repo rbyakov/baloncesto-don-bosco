@@ -109,23 +109,23 @@
      "pos": 1,
      "teamId": 10617,
      "team": "CB Grao",
-     "g": 7,
-     "w": 7,
+     "g": 8,
+     "w": 8,
      "l": 0,
-     "pf": 404,
-     "pa": 168,
-     "pts": 14
+     "pf": 439,
+     "pa": 185,
+     "pts": 16
     },
     {
      "pos": 2,
      "teamId": 10295,
      "team": "CDE Calasanz Valencia Naranja",
-     "g": 7,
-     "w": 6,
+     "g": 8,
+     "w": 7,
      "l": 1,
-     "pf": 412,
-     "pa": 297,
-     "pts": 13
+     "pf": 482,
+     "pa": 343,
+     "pts": 15
     },
     {
      "pos": 3,
@@ -140,6 +140,17 @@
     },
     {
      "pos": 4,
+     "teamId": 10554,
+     "team": "Mislata BC Blanco",
+     "g": 8,
+     "w": 2,
+     "l": 6,
+     "pf": 287,
+     "pa": 423,
+     "pts": 10
+    },
+    {
+     "pos": 5,
      "teamId": 11546,
      "team": "Burger L'Horta-CD Berenguer Dalmau Groc",
      "g": 7,
@@ -150,26 +161,15 @@
      "pts": 9
     },
     {
-     "pos": 5,
-     "teamId": 10554,
-     "team": "Mislata BC Blanco",
-     "g": 7,
-     "w": 2,
-     "l": 5,
-     "pf": 270,
-     "pa": 388,
-     "pts": 9
-    },
-    {
      "pos": 6,
      "teamId": 11205,
      "team": "C. B. Tabernes Blanques B",
-     "g": 7,
+     "g": 8,
      "w": 0,
-     "l": 7,
-     "pf": 198,
-     "pa": 400,
-     "pts": 7
+     "l": 8,
+     "pf": 244,
+     "pa": 470,
+     "pts": 8
     }
    ]
   }
@@ -1199,5 +1199,5 @@
    "box": null
   }
  ],
- "updated": "2026-11-28T15:24:33.654Z"
+ "updated": "2026-12-05T15:30:16.681Z"
 }
