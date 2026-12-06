@@ -131,15 +131,26 @@
      "pos": 3,
      "teamId": 11425,
      "team": "CD Don Bosco C",
-     "g": 7,
-     "w": 4,
+     "g": 8,
+     "w": 5,
      "l": 3,
-     "pf": 371,
-     "pa": 303,
-     "pts": 11
+     "pf": 450,
+     "pa": 341,
+     "pts": 13
     },
     {
      "pos": 4,
+     "teamId": 11546,
+     "team": "Burger L'Horta-CD Berenguer Dalmau Groc",
+     "g": 8,
+     "w": 2,
+     "l": 6,
+     "pf": 319,
+     "pa": 459,
+     "pts": 10
+    },
+    {
+     "pos": 5,
      "teamId": 10554,
      "team": "Mislata BC Blanco",
      "g": 8,
@@ -148,17 +159,6 @@
      "pf": 287,
      "pa": 423,
      "pts": 10
-    },
-    {
-     "pos": 5,
-     "teamId": 11546,
-     "team": "Burger L'Horta-CD Berenguer Dalmau Groc",
-     "g": 7,
-     "w": 2,
-     "l": 5,
-     "pf": 281,
-     "pa": 380,
-     "pts": 9
     },
     {
      "pos": 6,
@@ -1164,8 +1164,8 @@
    "away": "Burger L'Horta-CD Berenguer Dalmau Groc",
    "homeId": 11425,
    "awayId": 11546,
-   "homeScore": null,
-   "awayScore": null,
+   "homeScore": 79,
+   "awayScore": 38,
    "venue": "Pab Salesianos",
    "groupId": 2841,
    "box": null
@@ -1199,5 +1199,5 @@
    "box": null
   }
  ],
- "updated": "2026-12-05T15:30:16.681Z"
+ "updated": "2026-12-06T15:32:46.828Z"
 }
