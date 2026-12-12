@@ -103,67 +103,67 @@
      "pos": 1,
      "teamId": 11911,
      "team": "EB Lliria Infantil Negre",
-     "g": 8,
-     "w": 8,
+     "g": 9,
+     "w": 9,
      "l": 0,
-     "pf": 476,
-     "pa": 264,
-     "pts": 16
+     "pf": 533,
+     "pa": 280,
+     "pts": 18
     },
     {
      "pos": 2,
      "teamId": 10128,
      "team": "Piedras Maestrazgo Jovens L´eliana",
-     "g": 8,
-     "w": 6,
+     "g": 9,
+     "w": 7,
      "l": 2,
-     "pf": 525,
-     "pa": 397,
-     "pts": 14
+     "pf": 579,
+     "pa": 410,
+     "pts": 16
     },
     {
      "pos": 3,
      "teamId": 10789,
      "team": "CB Moncada \"a\"",
-     "g": 8,
-     "w": 5,
+     "g": 9,
+     "w": 6,
      "l": 3,
-     "pf": 499,
-     "pa": 445,
-     "pts": 13
+     "pf": 567,
+     "pa": 498,
+     "pts": 15
     },
     {
      "pos": 4,
      "teamId": 12980,
      "team": "CD Don Bosco A",
-     "g": 8,
+     "g": 9,
      "w": 3,
-     "l": 5,
-     "pf": 459,
-     "pa": 452,
-     "pts": 11
+     "l": 6,
+     "pf": 512,
+     "pa": 520,
+     "pts": 12
     },
     {
      "pos": 5,
      "teamId": 10645,
      "team": "N.b. Paterna A 2013",
-     "g": 8,
+     "g": 9,
      "w": 2,
-     "l": 6,
-     "pf": 303,
-     "pa": 489,
-     "pts": 10
+     "l": 7,
+     "pf": 319,
+     "pa": 546,
+     "pts": 11
     },
     {
      "pos": 6,
      "teamId": 10448,
      "team": "CD Escuelas Pías A",
-     "g": 8,
+     "g": 9,
      "w": 0,
-     "l": 7,
-     "pf": 179,
-     "pa": 394,
-     "pts": 7
+     "l": 8,
+     "pf": 192,
+     "pa": 448,
+     "pts": 8
     }
    ]
   }
@@ -1413,11 +1413,156 @@
    "away": "CD Don Bosco A",
    "homeId": 10789,
    "awayId": 12980,
-   "homeScore": null,
-   "awayScore": null,
+   "homeScore": 68,
+   "awayScore": 53,
    "venue": "Pabellón Polideportivo Sara Moreno Y Vicente Lli",
    "groupId": 2819,
-   "box": null
+   "box": [
+    {
+     "p": "1spu8np",
+     "no": 1,
+     "min": 16,
+     "pts": 2,
+     "p2": 1,
+     "p3": 0,
+     "p3a": 0,
+     "ft": 0,
+     "fta": 0,
+     "pf": 4
+    },
+    {
+     "p": "v9hgqc",
+     "no": 6,
+     "min": 20,
+     "pts": 18,
+     "p2": 7,
+     "p3": 1,
+     "p3a": 1,
+     "ft": 1,
+     "fta": 1,
+     "pf": 1
+    },
+    {
+     "p": "1lhcahq",
+     "no": 7,
+     "min": 15,
+     "pts": 0,
+     "p2": 0,
+     "p3": 0,
+     "p3a": 0,
+     "ft": 0,
+     "fta": 0,
+     "pf": 3
+    },
+    {
+     "p": "6uba6t",
+     "no": 10,
+     "min": 18,
+     "pts": 7,
+     "p2": 2,
+     "p3": 1,
+     "p3a": 1,
+     "ft": 0,
+     "fta": 0,
+     "pf": 1
+    },
+    {
+     "p": "1tn8vw6",
+     "no": 11,
+     "min": 17,
+     "pts": 0,
+     "p2": 0,
+     "p3": 0,
+     "p3a": 0,
+     "ft": 0,
+     "fta": 0,
+     "pf": 2
+    },
+    {
+     "p": "1nczzpq",
+     "no": 14,
+     "min": 20,
+     "pts": 8,
+     "p2": 3,
+     "p3": 0,
+     "p3a": 0,
+     "ft": 2,
+     "fta": 3,
+     "pf": 0
+    },
+    {
+     "p": "1m5gujm",
+     "no": 21,
+     "min": 19,
+     "pts": 2,
+     "p2": 0,
+     "p3": 0,
+     "p3a": 0,
+     "ft": 2,
+     "fta": 2,
+     "pf": 3
+    },
+    {
+     "p": "1h7jpvw",
+     "no": 22,
+     "min": 14,
+     "pts": 5,
+     "p2": 1,
+     "p3": 1,
+     "p3a": 1,
+     "ft": 0,
+     "fta": 0,
+     "pf": 5
+    },
+    {
+     "p": "1el893f",
+     "no": 24,
+     "min": 18,
+     "pts": 2,
+     "p2": 1,
+     "p3": 0,
+     "p3a": 0,
+     "ft": 0,
+     "fta": 0,
+     "pf": 1
+    },
+    {
+     "p": "q1tn57",
+     "no": 33,
+     "min": 16,
+     "pts": 3,
+     "p2": 1,
+     "p3": 0,
+     "p3a": 0,
+     "ft": 1,
+     "fta": 2,
+     "pf": 1
+    },
+    {
+     "p": "xneoz6",
+     "no": 34,
+     "min": 12,
+     "pts": 5,
+     "p2": 2,
+     "p3": 0,
+     "p3a": 0,
+     "ft": 1,
+     "fta": 1,
+     "pf": 1
+    },
+    {
+     "p": "wcfqza",
+     "no": 35,
+     "min": 15,
+     "pts": 1,
+     "p2": 0,
+     "p3": 0,
+     "p3a": 0,
+     "ft": 1,
+     "fta": 4,
+     "pf": 2
+    }
+   ]
   },
   {
    "id": 73468,
@@ -1434,5 +1579,5 @@
    "box": null
   }
  ],
- "updated": "2026-12-05T22:27:12.800Z"
+ "updated": "2026-12-12T21:58:24.506Z"
 }

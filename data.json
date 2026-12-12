@@ -121,34 +121,34 @@
      "pos": 1,
      "teamId": 13015,
      "team": "Ferriemocion Claret Azul",
-     "g": 8,
-     "w": 8,
+     "g": 9,
+     "w": 9,
      "l": 0,
-     "pf": 593,
-     "pa": 343,
-     "pts": 16
+     "pf": 667,
+     "pa": 410,
+     "pts": 18
     },
     {
      "pos": 2,
      "teamId": 10689,
      "team": "Picanya Bàsquet Futurpiso 13",
-     "g": 8,
+     "g": 9,
      "w": 7,
-     "l": 1,
-     "pf": 495,
-     "pa": 331,
-     "pts": 15
+     "l": 2,
+     "pf": 562,
+     "pa": 405,
+     "pts": 16
     },
     {
      "pos": 3,
      "teamId": 10520,
      "team": "Jesuitas M Blanco",
-     "g": 8,
-     "w": 4,
+     "g": 9,
+     "w": 5,
      "l": 4,
-     "pf": 456,
-     "pa": 473,
-     "pts": 12
+     "pf": 517,
+     "pa": 514,
+     "pts": 14
     },
     {
      "pos": 4,
@@ -163,6 +163,17 @@
     },
     {
      "pos": 5,
+     "teamId": 13583,
+     "team": "Arte Láctico CB Chiva",
+     "g": 9,
+     "w": 1,
+     "l": 8,
+     "pf": 332,
+     "pa": 577,
+     "pts": 10
+    },
+    {
+     "pos": 6,
      "teamId": 12981,
      "team": "CD Don Bosco B",
      "g": 8,
@@ -170,17 +181,6 @@
      "l": 7,
      "pf": 292,
      "pa": 475,
-     "pts": 9
-    },
-    {
-     "pos": 6,
-     "teamId": 13583,
-     "team": "Arte Láctico CB Chiva",
-     "g": 8,
-     "w": 1,
-     "l": 7,
-     "pf": 291,
-     "pa": 516,
      "pts": 9
     }
    ]
@@ -1452,5 +1452,5 @@
    "box": null
   }
  ],
- "updated": "2026-12-05T15:30:07.001Z"
+ "updated": "2026-12-12T21:58:18.404Z"
 }
