@@ -120,12 +120,12 @@
      "pos": 2,
      "teamId": 10295,
      "team": "CDE Calasanz Valencia Naranja",
-     "g": 9,
+     "g": 10,
      "w": 7,
-     "l": 2,
-     "pf": 530,
-     "pa": 399,
-     "pts": 16
+     "l": 3,
+     "pf": 576,
+     "pa": 451,
+     "pts": 17
     },
     {
      "pos": 3,
@@ -142,12 +142,12 @@
      "pos": 4,
      "teamId": 11546,
      "team": "Burger L'Horta-CD Berenguer Dalmau Groc",
-     "g": 9,
-     "w": 2,
+     "g": 10,
+     "w": 3,
      "l": 7,
-     "pf": 349,
-     "pa": 497,
-     "pts": 11
+     "pf": 401,
+     "pa": 543,
+     "pts": 13
     },
     {
      "pos": 5,
@@ -1465,5 +1465,5 @@
    "box": null
   }
  ],
- "updated": "2026-12-12T21:58:30.960Z"
+ "updated": "2026-12-18T22:45:59.549Z"
 }
