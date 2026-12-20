@@ -103,23 +103,23 @@
      "pos": 1,
      "teamId": 11911,
      "team": "EB Lliria Infantil Negre",
-     "g": 9,
-     "w": 9,
+     "g": 10,
+     "w": 10,
      "l": 0,
-     "pf": 533,
-     "pa": 280,
-     "pts": 18
+     "pf": 593,
+     "pa": 331,
+     "pts": 20
     },
     {
      "pos": 2,
      "teamId": 10128,
      "team": "Piedras Maestrazgo Jovens L´eliana",
-     "g": 9,
+     "g": 10,
      "w": 7,
-     "l": 2,
-     "pf": 579,
-     "pa": 410,
-     "pts": 16
+     "l": 3,
+     "pf": 630,
+     "pa": 470,
+     "pts": 17
     },
     {
      "pos": 3,
@@ -1724,5 +1724,5 @@
    ]
   }
  ],
- "updated": "2026-12-19T16:55:30.657Z"
+ "updated": "2026-12-20T11:58:38.035Z"
 }
