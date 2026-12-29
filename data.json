@@ -184,6 +184,13 @@
      "pts": 11
     }
    ]
+  },
+  {
+   "id": 2871,
+   "name": "Gr C",
+   "phase": "Fase Regular",
+   "category": "Infantil Masculino IR Campeonato 2ª Zonal",
+   "standing": []
   }
  ],
  "matches": [
@@ -1740,7 +1747,203 @@
      "pf": 0
     }
    ]
+  },
+  {
+   "id": 84617,
+   "round": 1,
+   "date": "2027-01-09 16:00:00",
+   "home": "CD Don Bosco B",
+   "away": "CB Pobla De Vallbona Infantil Rojo",
+   "homeId": 12981,
+   "awayId": 10260,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Pab Salesianos",
+   "groupId": 2871,
+   "box": null
+  },
+  {
+   "id": 84621,
+   "round": 2,
+   "date": "2027-01-16 11:00:00",
+   "home": "CB Eliseo Vidal 2014",
+   "away": "CD Don Bosco B",
+   "homeId": 11680,
+   "awayId": 12981,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Col Eliseo Vidal",
+   "groupId": 2871,
+   "box": null
+  },
+  {
+   "id": 84624,
+   "round": 3,
+   "date": "2027-01-23 16:00:00",
+   "home": "CD Don Bosco B",
+   "away": "CB Escolapias Imn",
+   "homeId": 12981,
+   "awayId": 12973,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Pab Salesianos",
+   "groupId": 2871,
+   "box": null
+  },
+  {
+   "id": 84630,
+   "round": 4,
+   "date": "2027-01-30 09:00:00",
+   "home": "CB Estudiantes Museros",
+   "away": "CD Don Bosco B",
+   "homeId": 13126,
+   "awayId": 12981,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Ies Museros",
+   "groupId": 2871,
+   "box": null
+  },
+  {
+   "id": 84631,
+   "round": 5,
+   "date": "2027-02-06 09:00:00",
+   "home": "Claret Benimaclet Blanco",
+   "away": "CD Don Bosco B",
+   "homeId": 13014,
+   "awayId": 12981,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Col Claret",
+   "groupId": 2871,
+   "box": null
+  },
+  {
+   "id": 84638,
+   "round": 6,
+   "date": "2027-02-13 16:00:00",
+   "home": "CD Don Bosco B",
+   "away": "Burjassot CB Amarillo",
+   "homeId": 12981,
+   "awayId": 11907,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Pab Salesianos",
+   "groupId": 2871,
+   "box": null
+  },
+  {
+   "id": 84640,
+   "round": 7,
+   "date": "2027-02-20 10:00:00",
+   "home": "CB Grao",
+   "away": "CD Don Bosco B",
+   "homeId": 10617,
+   "awayId": 12981,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Pab Muni Malvarrosa",
+   "groupId": 2871,
+   "box": null
+  },
+  {
+   "id": 84645,
+   "round": 8,
+   "date": "2027-02-27 09:30:00",
+   "home": "CB Pobla De Vallbona Infantil Rojo",
+   "away": "CD Don Bosco B",
+   "homeId": 10260,
+   "awayId": 12981,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Pab Muni Pobla Vallbona",
+   "groupId": 2871,
+   "box": null
+  },
+  {
+   "id": 84649,
+   "round": 9,
+   "date": "2027-03-06 16:00:00",
+   "home": "CD Don Bosco B",
+   "away": "CB Eliseo Vidal 2014",
+   "homeId": 12981,
+   "awayId": 11680,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Pab Salesianos",
+   "groupId": 2871,
+   "box": null
+  },
+  {
+   "id": 84652,
+   "round": 10,
+   "date": "2027-03-13 09:00:00",
+   "home": "CB Escolapias Imn",
+   "away": "CD Don Bosco B",
+   "homeId": 12973,
+   "awayId": 12981,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Col Escolapias",
+   "groupId": 2871,
+   "box": null
+  },
+  {
+   "id": 84658,
+   "round": 11,
+   "date": "2027-03-20 16:00:00",
+   "home": "CD Don Bosco B",
+   "away": "CB Estudiantes Museros",
+   "homeId": 12981,
+   "awayId": 13126,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Pab Salesianos",
+   "groupId": 2871,
+   "box": null
+  },
+  {
+   "id": 84659,
+   "round": 12,
+   "date": "2027-04-03 16:00:00",
+   "home": "CD Don Bosco B",
+   "away": "Claret Benimaclet Blanco",
+   "homeId": 12981,
+   "awayId": 13014,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Pab Salesianos",
+   "groupId": 2871,
+   "box": null
+  },
+  {
+   "id": 84666,
+   "round": 13,
+   "date": "2027-04-10 11:00:00",
+   "home": "Burjassot CB Amarillo",
+   "away": "CD Don Bosco B",
+   "homeId": 11907,
+   "awayId": 12981,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Poli Muni Burjassot",
+   "groupId": 2871,
+   "box": null
+  },
+  {
+   "id": 84668,
+   "round": 14,
+   "date": "2027-04-17 16:00:00",
+   "home": "CD Don Bosco B",
+   "away": "CB Grao",
+   "homeId": 12981,
+   "awayId": 10617,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Pab Salesianos",
+   "groupId": 2871,
+   "box": null
   }
  ],
- "updated": "2026-12-19T20:11:44.874Z"
+ "updated": "2026-12-29T15:46:01.384Z"
 }

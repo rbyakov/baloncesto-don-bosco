@@ -172,6 +172,13 @@
      "pts": 11
     }
    ]
+  },
+  {
+   "id": 2881,
+   "name": "Gr B",
+   "phase": "Fase Regular",
+   "category": "Infantil Masculino IR Campeonato 3ª Zonal",
+   "standing": []
   }
  ],
  "matches": [
@@ -1584,7 +1591,203 @@
      "pf": 2
     }
    ]
+  },
+  {
+   "id": 84994,
+   "round": 1,
+   "date": "2027-01-10 13:00:00",
+   "home": "CD Don Bosco C",
+   "away": "EB Lliria Infantil Mix",
+   "homeId": 11425,
+   "awayId": 13575,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Pab Salesianos",
+   "groupId": 2881,
+   "box": null
+  },
+  {
+   "id": 85000,
+   "round": 2,
+   "date": "2027-01-16 10:45:00",
+   "home": "C. B. Tabernes Blanques B",
+   "away": "CD Don Bosco C",
+   "homeId": 11205,
+   "awayId": 11425,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Pab Muni Tabernes Blanques",
+   "groupId": 2881,
+   "box": null
+  },
+  {
+   "id": 85001,
+   "round": 3,
+   "date": "2027-01-24 09:00:00",
+   "home": "CB Morvedre",
+   "away": "CD Don Bosco C",
+   "homeId": 12894,
+   "awayId": 11425,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Pab Muni Casa Joventut",
+   "groupId": 2881,
+   "box": null
+  },
+  {
+   "id": 85008,
+   "round": 4,
+   "date": "2027-01-31 13:00:00",
+   "home": "CD Don Bosco C",
+   "away": "Geteco Ceb Puçol Groc",
+   "homeId": 11425,
+   "awayId": 11272,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Pab Salesianos",
+   "groupId": 2881,
+   "box": null
+  },
+  {
+   "id": 85010,
+   "round": 5,
+   "date": "2027-02-06 10:30:00",
+   "home": "Nou Basquet Alboraya Negro",
+   "away": "CD Don Bosco C",
+   "homeId": 10394,
+   "awayId": 11425,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Palau Esports Alboraya",
+   "groupId": 2881,
+   "box": null
+  },
+  {
+   "id": 85015,
+   "round": 6,
+   "date": "2027-02-14 13:00:00",
+   "home": "CD Don Bosco C",
+   "away": "Emb Godella B",
+   "homeId": 11425,
+   "awayId": 13509,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Pab Salesianos",
+   "groupId": 2881,
+   "box": null
+  },
+  {
+   "id": 85019,
+   "round": 7,
+   "date": "2027-02-21 11:00:00",
+   "home": "CB Puerto Sagunto",
+   "away": "CD Don Bosco C",
+   "homeId": 12787,
+   "awayId": 11425,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Pab Muni Jose Veral",
+   "groupId": 2881,
+   "box": null
+  },
+  {
+   "id": 85022,
+   "round": 8,
+   "date": "2027-02-27 11:00:00",
+   "home": "EB Lliria Infantil Mix",
+   "away": "CD Don Bosco C",
+   "homeId": 13575,
+   "awayId": 11425,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Pab Muni Viejo",
+   "groupId": 2881,
+   "box": null
+  },
+  {
+   "id": 85028,
+   "round": 9,
+   "date": "2027-03-07 13:00:00",
+   "home": "CD Don Bosco C",
+   "away": "C. B. Tabernes Blanques B",
+   "homeId": 11425,
+   "awayId": 11205,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Pab Salesianos",
+   "groupId": 2881,
+   "box": null
+  },
+  {
+   "id": 85029,
+   "round": 10,
+   "date": "2027-03-14 13:00:00",
+   "home": "CD Don Bosco C",
+   "away": "CB Morvedre",
+   "homeId": 11425,
+   "awayId": 12894,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Pab Salesianos",
+   "groupId": 2881,
+   "box": null
+  },
+  {
+   "id": 85036,
+   "round": 11,
+   "date": "2027-03-20 09:00:00",
+   "home": "Geteco Ceb Puçol Groc",
+   "away": "CD Don Bosco C",
+   "homeId": 11272,
+   "awayId": 11425,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Poli Muni Puçol",
+   "groupId": 2881,
+   "box": null
+  },
+  {
+   "id": 85038,
+   "round": 12,
+   "date": "2027-04-04 13:00:00",
+   "home": "CD Don Bosco C",
+   "away": "Nou Basquet Alboraya Negro",
+   "homeId": 11425,
+   "awayId": 10394,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Pab Salesianos",
+   "groupId": 2881,
+   "box": null
+  },
+  {
+   "id": 85043,
+   "round": 13,
+   "date": "2027-04-10 09:00:00",
+   "home": "Emb Godella B",
+   "away": "CD Don Bosco C",
+   "homeId": 13509,
+   "awayId": 11425,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Pab Muni Godella",
+   "groupId": 2881,
+   "box": null
+  },
+  {
+   "id": 85047,
+   "round": 14,
+   "date": "2027-04-18 13:00:00",
+   "home": "CD Don Bosco C",
+   "away": "CB Puerto Sagunto",
+   "homeId": 11425,
+   "awayId": 12787,
+   "homeScore": null,
+   "awayScore": null,
+   "venue": "Pab Salesianos",
+   "groupId": 2881,
+   "box": null
   }
  ],
- "updated": "2026-12-21T16:51:14.653Z"
+ "updated": "2026-12-29T15:46:13.249Z"
 }
