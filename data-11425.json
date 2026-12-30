@@ -1637,7 +1637,7 @@
   {
    "id": 85008,
    "round": 4,
-   "date": "2027-01-31 13:00:00",
+   "date": "2027-01-31 11:00:00",
    "home": "CD Don Bosco C",
    "away": "Geteco Ceb Puçol Groc",
    "homeId": 11425,
@@ -1665,7 +1665,7 @@
   {
    "id": 85015,
    "round": 6,
-   "date": "2027-02-14 13:00:00",
+   "date": "2027-02-14 11:00:00",
    "home": "CD Don Bosco C",
    "away": "Emb Godella B",
    "homeId": 11425,
@@ -1721,7 +1721,7 @@
   {
    "id": 85029,
    "round": 10,
-   "date": "2027-03-14 13:00:00",
+   "date": "2027-03-13 16:00:00",
    "home": "CD Don Bosco C",
    "away": "CB Morvedre",
    "homeId": 11425,
@@ -1749,7 +1749,7 @@
   {
    "id": 85038,
    "round": 12,
-   "date": "2027-04-04 13:00:00",
+   "date": "2027-04-04 11:00:00",
    "home": "CD Don Bosco C",
    "away": "Nou Basquet Alboraya Negro",
    "homeId": 11425,
@@ -1777,7 +1777,7 @@
   {
    "id": 85047,
    "round": 14,
-   "date": "2027-04-18 13:00:00",
+   "date": "2027-04-17 16:00:00",
    "home": "CD Don Bosco C",
    "away": "CB Puerto Sagunto",
    "homeId": 11425,
@@ -1789,5 +1789,5 @@
    "box": null
   }
  ],
- "updated": "2026-12-29T15:46:13.249Z"
+ "updated": "2026-12-30T15:05:18.844Z"
 }
